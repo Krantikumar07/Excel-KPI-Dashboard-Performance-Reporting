@@ -6,7 +6,7 @@
 > **Automated executive KPI reporting workbook in Microsoft Excel featuring target-vs-actual variance tracking, slicers, and dynamic performance charts.**
 
 ## 🖼️ Project Preview
-![Excel KPI Dashboard Preview](project-preview.png.jpg)
+![Excel KPI Dashboard Preview](project-preview.jpg.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Weekly and monthly performance metrics were compiled manually across multiple sheets, making target-vs-actual tracking slow and error-prone.

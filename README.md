@@ -1,7 +1,6 @@
+# Excel — Excel KPI Dashboard & Performance Reporting
 
 
-```markdown
-#  Excel KPI Dashboard & Performance Reporting
 
 > **Automated executive KPI reporting workbook in Microsoft Excel featuring target-vs-actual variance tracking, slicers, and dynamic performance charts.**
 
@@ -33,3 +32,4 @@ Excel-KPI-Dashboard-Performance-Reporting/
 ├── Excel_KPI_Dashboard.xlsx
 ├── project-preview.png
 └── README.md
+
